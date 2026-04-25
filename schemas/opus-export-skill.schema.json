@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opus-etude.local/schemas/opus-export-skill.schema.json",
+  "title": "OpusExportSkill",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "groupId",
+    "name",
+    "level",
+    "xp",
+    "maxXp",
+    "corePrinciple",
+    "before",
+    "during",
+    "after",
+    "resources",
+    "evidenceRefs"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "groupId": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "level": { "type": "number" },
+    "xp": { "type": "number" },
+    "maxXp": { "type": "number" },
+    "corePrinciple": { "type": "string", "minLength": 1 },
+    "before": { "type": "string" },
+    "during": { "type": "array", "items": { "type": "string" } },
+    "after": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["symptom", "cause", "prescription"],
+        "properties": {
+          "symptom": { "type": "string" },
+          "cause": { "type": "string" },
+          "prescription": { "type": "string" }
+        }
+      }
+    },
+    "resources": { "type": "array" },
+    "evidenceRefs": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^claim_[a-z0-9_]+$" }
+    }
+  }
+}
+

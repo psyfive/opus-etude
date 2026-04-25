@@ -1,0 +1,13 @@
+# Raw source assets can contain copyrighted or private material.
+sources/raw/*
+!sources/raw/.gitkeep
+
+# Local extraction/cache output.
+.cache/
+.tmp/
+node_modules/
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+

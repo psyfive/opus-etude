@@ -1,0 +1,415 @@
+[
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_1_1",
+    "skillCandidateId": "A-1-1",
+    "opusSkillId": "A-1-1",
+    "category": "A",
+    "groupId": "A-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_1_2",
+    "skillCandidateId": "A-1-2",
+    "opusSkillId": "A-1-2",
+    "category": "A",
+    "groupId": "A-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_1_3",
+    "skillCandidateId": "A-1-3",
+    "opusSkillId": "A-1-3",
+    "category": "A",
+    "groupId": "A-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_1_4",
+    "skillCandidateId": "A-1-4",
+    "opusSkillId": "A-1-4",
+    "category": "A",
+    "groupId": "A-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_2_1",
+    "skillCandidateId": "A-2-1",
+    "opusSkillId": "A-2-1",
+    "category": "A",
+    "groupId": "A-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_2_2",
+    "skillCandidateId": "A-2-2",
+    "opusSkillId": "A-2-2",
+    "category": "A",
+    "groupId": "A-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_2_3",
+    "skillCandidateId": "A-2-3",
+    "opusSkillId": "A-2-3",
+    "category": "A",
+    "groupId": "A-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_2_4",
+    "skillCandidateId": "A-2-4",
+    "opusSkillId": "A-2-4",
+    "category": "A",
+    "groupId": "A-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_3_1",
+    "skillCandidateId": "A-3-1",
+    "opusSkillId": "A-3-1",
+    "category": "A",
+    "groupId": "A-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_3_2",
+    "skillCandidateId": "A-3-2",
+    "opusSkillId": "A-3-2",
+    "category": "A",
+    "groupId": "A-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_3_3",
+    "skillCandidateId": "A-3-3",
+    "opusSkillId": "A-3-3",
+    "category": "A",
+    "groupId": "A-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_3_4",
+    "skillCandidateId": "A-3-4",
+    "opusSkillId": "A-3-4",
+    "category": "A",
+    "groupId": "A-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_3_5",
+    "skillCandidateId": "A-3-5",
+    "opusSkillId": "A-3-5",
+    "category": "A",
+    "groupId": "A-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_4_1",
+    "skillCandidateId": "A-4-1",
+    "opusSkillId": "A-4-1",
+    "category": "A",
+    "groupId": "A-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_4_2",
+    "skillCandidateId": "A-4-2",
+    "opusSkillId": "A-4-2",
+    "category": "A",
+    "groupId": "A-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_4_3",
+    "skillCandidateId": "A-4-3",
+    "opusSkillId": "A-4-3",
+    "category": "A",
+    "groupId": "A-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_5_1",
+    "skillCandidateId": "A-5-1",
+    "opusSkillId": "A-5-1",
+    "category": "A",
+    "groupId": "A-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_5_2",
+    "skillCandidateId": "A-5-2",
+    "opusSkillId": "A-5-2",
+    "category": "A",
+    "groupId": "A-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_5_3",
+    "skillCandidateId": "A-5-3",
+    "opusSkillId": "A-5-3",
+    "category": "A",
+    "groupId": "A-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_5_4",
+    "skillCandidateId": "A-5-4",
+    "opusSkillId": "A-5-4",
+    "category": "A",
+    "groupId": "A-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_6_1",
+    "skillCandidateId": "A-6-1",
+    "opusSkillId": "A-6-1",
+    "category": "A",
+    "groupId": "A-6"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_7_1",
+    "skillCandidateId": "A-7-1",
+    "opusSkillId": "A-7-1",
+    "category": "A",
+    "groupId": "A-7"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_7_2",
+    "skillCandidateId": "A-7-2",
+    "opusSkillId": "A-7-2",
+    "category": "A",
+    "groupId": "A-7"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_a_8_1",
+    "skillCandidateId": "A-8-1",
+    "opusSkillId": "A-8-1",
+    "category": "A",
+    "groupId": "A-8"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_1_1",
+    "skillCandidateId": "B-1-1",
+    "opusSkillId": "B-1-1",
+    "category": "B",
+    "groupId": "B-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_1_2",
+    "skillCandidateId": "B-1-2",
+    "opusSkillId": "B-1-2",
+    "category": "B",
+    "groupId": "B-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_1_3",
+    "skillCandidateId": "B-1-3",
+    "opusSkillId": "B-1-3",
+    "category": "B",
+    "groupId": "B-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_2_1",
+    "skillCandidateId": "B-2-1",
+    "opusSkillId": "B-2-1",
+    "category": "B",
+    "groupId": "B-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_2_2",
+    "skillCandidateId": "B-2-2",
+    "opusSkillId": "B-2-2",
+    "category": "B",
+    "groupId": "B-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_2_3",
+    "skillCandidateId": "B-2-3",
+    "opusSkillId": "B-2-3",
+    "category": "B",
+    "groupId": "B-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_2_4",
+    "skillCandidateId": "B-2-4",
+    "opusSkillId": "B-2-4",
+    "category": "B",
+    "groupId": "B-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_3_1",
+    "skillCandidateId": "B-3-1",
+    "opusSkillId": "B-3-1",
+    "category": "B",
+    "groupId": "B-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_3_2",
+    "skillCandidateId": "B-3-2",
+    "opusSkillId": "B-3-2",
+    "category": "B",
+    "groupId": "B-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_3_3",
+    "skillCandidateId": "B-3-3",
+    "opusSkillId": "B-3-3",
+    "category": "B",
+    "groupId": "B-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_4_1",
+    "skillCandidateId": "B-4-1",
+    "opusSkillId": "B-4-1",
+    "category": "B",
+    "groupId": "B-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_4_2",
+    "skillCandidateId": "B-4-2",
+    "opusSkillId": "B-4-2",
+    "category": "B",
+    "groupId": "B-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_4_3",
+    "skillCandidateId": "B-4-3",
+    "opusSkillId": "B-4-3",
+    "category": "B",
+    "groupId": "B-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_4_4",
+    "skillCandidateId": "B-4-4",
+    "opusSkillId": "B-4-4",
+    "category": "B",
+    "groupId": "B-4"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_1",
+    "skillCandidateId": "B-5-1",
+    "opusSkillId": "B-5-1",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_2",
+    "skillCandidateId": "B-5-2",
+    "opusSkillId": "B-5-2",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_3",
+    "skillCandidateId": "B-5-3",
+    "opusSkillId": "B-5-3",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_4",
+    "skillCandidateId": "B-5-4",
+    "opusSkillId": "B-5-4",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_5",
+    "skillCandidateId": "B-5-5",
+    "opusSkillId": "B-5-5",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_6",
+    "skillCandidateId": "B-5-6",
+    "opusSkillId": "B-5-6",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_7",
+    "skillCandidateId": "B-5-7",
+    "opusSkillId": "B-5-7",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_b_5_8",
+    "skillCandidateId": "B-5-8",
+    "opusSkillId": "B-5-8",
+    "category": "B",
+    "groupId": "B-5"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_1_1",
+    "skillCandidateId": "C-1-1",
+    "opusSkillId": "C-1-1",
+    "category": "C",
+    "groupId": "C-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_1_2",
+    "skillCandidateId": "C-1-2",
+    "opusSkillId": "C-1-2",
+    "category": "C",
+    "groupId": "C-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_1_3",
+    "skillCandidateId": "C-1-3",
+    "opusSkillId": "C-1-3",
+    "category": "C",
+    "groupId": "C-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_1_4",
+    "skillCandidateId": "C-1-4",
+    "opusSkillId": "C-1-4",
+    "category": "C",
+    "groupId": "C-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_2_1",
+    "skillCandidateId": "C-2-1",
+    "opusSkillId": "C-2-1",
+    "category": "C",
+    "groupId": "C-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_2_2",
+    "skillCandidateId": "C-2-2",
+    "opusSkillId": "C-2-2",
+    "category": "C",
+    "groupId": "C-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_2_3",
+    "skillCandidateId": "C-2-3",
+    "opusSkillId": "C-2-3",
+    "category": "C",
+    "groupId": "C-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_3_1",
+    "skillCandidateId": "C-3-1",
+    "opusSkillId": "C-3-1",
+    "category": "C",
+    "groupId": "C-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_c_3_2",
+    "skillCandidateId": "C-3-2",
+    "opusSkillId": "C-3-2",
+    "category": "C",
+    "groupId": "C-3"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_d_1_1",
+    "skillCandidateId": "D-1-1",
+    "opusSkillId": "D-1-1",
+    "category": "D",
+    "groupId": "D-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_d_1_2",
+    "skillCandidateId": "D-1-2",
+    "opusSkillId": "D-1-2",
+    "category": "D",
+    "groupId": "D-1"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_d_2_1",
+    "skillCandidateId": "D-2-1",
+    "opusSkillId": "D-2-1",
+    "category": "D",
+    "groupId": "D-2"
+  },
+  {
+    "knowledgeRecordId": "kr_opus_baseline_d_2_2",
+    "skillCandidateId": "D-2-2",
+    "opusSkillId": "D-2-2",
+    "category": "D",
+    "groupId": "D-2"
+  }
+]

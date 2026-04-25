@@ -1,0 +1,14 @@
+{
+  "name": "opus-etude",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Etude: Opus Knowledge & Taxonomy Foundry",
+  "scripts": {
+    "baseline": "node tools/export/bootstrap-baseline.mjs",
+    "validate": "node tools/validate/validate.mjs",
+    "export:opus": "node tools/export/export-opus.mjs",
+    "check": "npm run validate && npm run export:opus && npm run validate"
+  }
+}
+

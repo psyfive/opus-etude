@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opus-etude.local/schemas/knowledge-record.schema.json",
+  "title": "KnowledgeRecord",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "recordType",
+    "sourceClaimIds",
+    "instrumentArea",
+    "practicePhase",
+    "difficulty",
+    "corePrinciple",
+    "practiceCues",
+    "diagnosticLogic",
+    "visualHints",
+    "interactionSpec",
+    "taxonomyCandidates",
+    "qualityScore",
+    "reviewStatus"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^kr_[a-z0-9_]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "summary": { "type": "string", "minLength": 1 },
+    "recordType": {
+      "type": "string",
+      "enum": ["principle", "technique", "diagnosis", "drill", "routine", "concept", "contrast"]
+    },
+    "sourceClaimIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^claim_[a-z0-9_]+$" }
+    },
+    "instrumentArea": {
+      "type": "string",
+      "enum": ["right-hand", "left-hand", "posture", "rhythm", "intonation", "expression", "equipment", "general"]
+    },
+    "practicePhase": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["before", "during", "after", "last-after"] }
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["beginner", "intermediate", "advanced", "expert"]
+    },
+    "corePrinciple": { "type": "string", "minLength": 1 },
+    "practiceCues": {
+      "type": "object",
+      "required": ["before", "during", "after"],
+      "properties": {
+        "before": { "type": "array", "items": { "type": "string" } },
+        "during": { "type": "array", "items": { "type": "string" } },
+        "after": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "diagnosticLogic": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["symptom", "likelyCause", "prescription"],
+        "properties": {
+          "symptom": { "type": "string" },
+          "likelyCause": { "type": "string" },
+          "prescription": { "type": "string" }
+        }
+      }
+    },
+    "visualHints": {
+      "type": "object",
+      "required": ["recommendedViews"],
+      "properties": {
+        "recommendedViews": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "diagramIdea": { "type": "string" }
+      }
+    },
+    "interactionSpec": {
+      "type": "object",
+      "required": ["userActions", "inputTypes"],
+      "properties": {
+        "userActions": { "type": "array", "items": { "type": "string" } },
+        "inputTypes": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "taxonomyCandidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "groupId", "skillName", "fitScore"],
+        "properties": {
+          "category": { "type": "string" },
+          "groupId": { "type": "string" },
+          "skillName": { "type": "string" },
+          "fitScore": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "qualityScore": {
+      "type": "object",
+      "required": ["clarity", "evidenceStrength", "practiceUsefulness", "taxonomyFit", "reusability"],
+      "properties": {
+        "clarity": { "type": "number" },
+        "evidenceStrength": { "type": "number" },
+        "practiceUsefulness": { "type": "number" },
+        "taxonomyFit": { "type": "number" },
+        "reusability": { "type": "number" }
+      }
+    },
+    "reviewStatus": {
+      "type": "string",
+      "enum": ["draft", "reviewed", "accepted", "rejected"]
+    }
+  }
+}
+

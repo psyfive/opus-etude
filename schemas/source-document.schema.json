@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opus-etude.local/schemas/source-document.schema.json",
+  "title": "SourceDocument",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["id", "title", "sourceType", "pathOrUrl", "licenseNote", "hash", "language", "status"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^src_[a-z0-9_]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "author": { "type": "string" },
+    "sourceType": {
+      "type": "string",
+      "enum": ["book", "article", "pdf", "video", "note", "lesson", "transcript", "web", "app-taxonomy", "mixed"]
+    },
+    "pathOrUrl": { "type": "string", "minLength": 1 },
+    "licenseNote": { "type": "string", "minLength": 1 },
+    "hash": { "type": "string", "minLength": 1 },
+    "language": {
+      "type": "string",
+      "enum": ["ko", "en", "ja", "mixed", "unknown"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["registered", "extracted", "normalized", "reviewed", "archived"]
+    }
+  }
+}
+

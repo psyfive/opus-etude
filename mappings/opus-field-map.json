@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "currentOpusPackageName": "opus",
+  "sourceFiles": [
+    "src/data/taxonomy/categoryA.js",
+    "src/data/taxonomy/categoryB.js",
+    "src/data/taxonomy/categoryC.js",
+    "src/data/taxonomy/categoryD.js",
+    "src/data/taxonomy/constants.js",
+    "src/data/taxonomy/connections.js"
+  ],
+  "consumerComponents": [
+    "src/components/library/LibraryView.jsx",
+    "src/components/library/SkillDetailModal.jsx",
+    "src/components/phases/CognitiveBriefing.jsx",
+    "src/components/phases/PracticeHUD.jsx",
+    "src/components/phases/DiagnosticInterface.jsx"
+  ],
+  "candidateToOpusExport": {
+    "id": "id",
+    "groupId": "groupId",
+    "name": "name",
+    "level": "level",
+    "xp": "xp",
+    "maxXp": "maxXp",
+    "corePrinciple": "corePrinciple",
+    "beforeGuide": "before",
+    "duringChecks": "during",
+    "diagnosticCases": "after",
+    "evidenceIds": "evidenceRefs"
+  },
+  "canonicalOnlyFields": [
+    "sourceClaimIds",
+    "practiceCues",
+    "diagnosticLogic",
+    "visualHints",
+    "interactionSpec",
+    "taxonomyCandidates",
+    "qualityScore"
+  ],
+  "exportOnlyLegacyFields": [
+    "beforeHtml",
+    "duringHtml",
+    "afterHtml"
+  ]
+}

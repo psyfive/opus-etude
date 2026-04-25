@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opus-etude.local/schemas/batch-report.schema.json",
+  "title": "BatchReport",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["batchId", "sourceIds", "claimIds", "knowledgeRecordIds", "skillCandidateIds", "reviewStatus", "summary"],
+  "properties": {
+    "batchId": { "type": "string", "minLength": 1 },
+    "sourceIds": { "type": "array", "items": { "type": "string" } },
+    "claimIds": { "type": "array", "items": { "type": "string" } },
+    "knowledgeRecordIds": { "type": "array", "items": { "type": "string" } },
+    "skillCandidateIds": { "type": "array", "items": { "type": "string" } },
+    "reviewStatus": { "type": "string", "enum": ["draft", "review", "accepted", "rejected"] },
+    "summary": { "type": "string" }
+  }
+}
+

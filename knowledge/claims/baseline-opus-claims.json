@@ -1,0 +1,887 @@
+[
+  {
+    "id": "claim_opus_baseline_a_1_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "엄지와 4번 손가락이 만드는 타원형 '틀(Frame)'이 넥을 부드럽게 감싸야 하며, 손목은 넥 아래로 돌출되지 않고 중립을 유지한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-1-1",
+    "topic": "왼손 프레임 & 자세",
+    "techniqueTags": [
+      "A",
+      "A-1",
+      "기초 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_1_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "각 손가락은 다른 손가락의 움직임에 영향받지 않고 독립적으로 올리고 내릴 수 있어야 하며, 이를 위해 기저 관절(MCP)의 굴곡 능력을 훈련한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-1-2",
+    "topic": "손가락 독립성",
+    "techniqueTags": [
+      "A",
+      "A-1",
+      "기초 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_1_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "음정을 만들기 위해 필요한 최소한의 압력만 사용하고, 음표가 끝나는 즉시 완전히 릴리즈하여 손의 긴장 축적을 방지한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-1-3",
+    "topic": "손가락 압력 & 릴리즈",
+    "techniqueTags": [
+      "A",
+      "A-1",
+      "기초 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_1_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "엄지는 1번 손가락 맞은편 넥 뒤에 자연스럽게 위치하며, 넥을 '집는' 것이 아니라 '가이드'하는 역할만 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-1-4",
+    "topic": "엄지 포지션 & 긴장 관리",
+    "techniqueTags": [
+      "A",
+      "A-1",
+      "기초 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_2_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "G·D·A·E 개방현은 완전5도 관계로 조율되어 있으며, 특정 음을 연주할 때 인접 개방현이 공명(sympathetic resonance)하면 음정이 정확하다는 물리적 증거가 된다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-2-1",
+    "topic": "개방현 공명 기준점",
+    "techniqueTags": [
+      "A",
+      "A-2",
+      "음정 (Intonation)"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_2_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "1번 손가락의 위치가 결정되면 나머지 2·3·4번 손가락의 상대 간격(반음/온음)이 일정하게 유지되는 프레임을 만들어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-2-2",
+    "topic": "핸드프레임 튜닝",
+    "techniqueTags": [
+      "A",
+      "A-2",
+      "음정 (Intonation)"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_2_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "두 현을 동시에 켜는 더블스톱에서 순수 음정(Just Intonation)은 특정 배음이 일치할 때 발생하는 '맥놀이(beat) 제로' 상태로 확인한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-2-3",
+    "topic": "더블스톱 음정",
+    "techniqueTags": [
+      "A",
+      "A-2",
+      "음정 (Intonation)"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_2_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "7포지션 이상에서는 손가락 간 간격이 매우 좁아지므로, 절대 위치보다는 이전 음과의 상대 거리(반음/온음)로 위치를 인식하는 것이 더 효과적이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-2-4",
+    "topic": "하이포지션 음정",
+    "techniqueTags": [
+      "A",
+      "A-2",
+      "음정 (Intonation)"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_3_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "스케일은 음정 훈련의 기초이자 보잉 균등화의 장이며, 활의 속도·압력·접촉점이 각 음에서 동일하게 유지되어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-3-1",
+    "topic": "1~2옥타브 스케일",
+    "techniqueTags": [
+      "A",
+      "A-3",
+      "스케일 & 아르페지오"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_3_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "3옥타브 스케일은 1포지션부터 최고 포지션까지 이동하는 종합 테크닉 훈련으로, 각 포지션 전환 지점의 음정 연속성이 핵심이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-3-2",
+    "topic": "3옥타브 스케일",
+    "techniqueTags": [
+      "A",
+      "A-3",
+      "스케일 & 아르페지오"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_3_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "3도, 6도, 옥타브 더블스톱 스케일은 두 선율 간 음정 관계를 실시간으로 조율하는 최상위 음정 훈련이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-3-3",
+    "topic": "더블스톱 스케일",
+    "techniqueTags": [
+      "A",
+      "A-3",
+      "스케일 & 아르페지오"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_3_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "아르페지오는 화음을 구성하는 음들을 순서대로 켜는 것으로, 각 음 간의 도약 거리가 크기 때문에 포지션 이동과 활 현 교차의 정밀한 조화가 필요하다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-3-4",
+    "topic": "아르페지오",
+    "techniqueTags": [
+      "A",
+      "A-3",
+      "스케일 & 아르페지오"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_3_5",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "반음계는 12개 반음 모두를 균등하게 짚는 훈련으로, 손가락 사이의 반음 간격 근육 기억과 포지션 이동의 유연성을 동시에 훈련한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-3-5",
+    "topic": "반음계 (Chromatic Scale)",
+    "techniqueTags": [
+      "A",
+      "A-3",
+      "스케일 & 아르페지오"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_4_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "포지션 이동은 팔 전체가 하나의 단위로 슬라이딩하는 것이며, 이동하는 손가락이 현 위에서 가이드 역할을 하여 미끄러지듯 이동한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-4-1",
+    "topic": "기초 시프팅",
+    "techniqueTags": [
+      "A",
+      "A-4",
+      "포지션 & 시프팅"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_4_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "3포지션 이상을 한 번에 이동하는 큰 시프팅은 '안내 손가락(guide finger)'이 현 위에서 경로를 안내하며, 도착 전 청각적 목표가 있어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-4-2",
+    "topic": "큰 포지션 이동",
+    "techniqueTags": [
+      "A",
+      "A-4",
+      "포지션 & 시프팅"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_4_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "이동 전후 손가락 번호가 다른 경우(예: 3번→1번 이동), 이동 중 손가락을 교체하는 타이밍이 정확해야 글리산도 없는 클린 시프트가 가능하다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-4-3",
+    "topic": "손가락 조합 시프팅",
+    "techniqueTags": [
+      "A",
+      "A-4",
+      "포지션 & 시프팅"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_5_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "비브라토는 음정을 기준점보다 아래로 낮췄다가 돌아오는 진동이며, 손목·팔·손가락 중 하나의 움직임이 이완된 상태에서 자연스럽게 발생해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-5-1",
+    "topic": "비브라토 기초 동작",
+    "techniqueTags": [
+      "A",
+      "A-5",
+      "비브라토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_5_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "비브라토의 폭(진동 크기)은 음악적 강도를, 속도(진동 횟수)는 긴장감과 에너지를 표현하며 연주자는 의도적으로 두 변수를 조합해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-5-2",
+    "topic": "비브라토 속도·폭 조절",
+    "techniqueTags": [
+      "A",
+      "A-5",
+      "비브라토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_5_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "긴 선율에서 비브라토가 끊이지 않고 자연스럽게 이어지려면 각 손가락이 독립적으로 비브라토를 생성할 수 있어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-5-3",
+    "topic": "연속 비브라토",
+    "techniqueTags": [
+      "A",
+      "A-5",
+      "비브라토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_5_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "4번(새끼) 손가락 비브라토는 해부학적으로 가장 약한 손가락을 사용하므로, 손의 전반적인 이완과 팔 비브라토의 보조가 반드시 필요하다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-5-4",
+    "topic": "새끼손가락 비브라토",
+    "techniqueTags": [
+      "A",
+      "A-5",
+      "비브라토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_6_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "트릴은 두 음 사이의 빠른 교대로, 아랫 손가락이 안정적으로 눌린 상태에서 윗 손가락만 빠르게 올리고 내리는 독립 운동이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-6-1",
+    "topic": "트릴 기초",
+    "techniqueTags": [
+      "A",
+      "A-6",
+      "트릴"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_7_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활로 다른 현을 켜는 도중 왼손 손가락으로 현을 튕기는 기법으로, 튕기는 손가락의 스냅 동작이 충분히 강해야 소리가 들린다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-7-1",
+    "topic": "왼손 피치카토",
+    "techniqueTags": [
+      "A",
+      "A-7",
+      "특수 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_7_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "현의 절점(node)에 손가락을 살짝 닿게 하면 배음만 울려 맑고 플루트 같은 음색이 나오며, 자연 하모닉스(4번 현 등)와 인공 하모닉스로 구분된다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-7-2",
+    "topic": "하모닉스 (Harmonics)",
+    "techniqueTags": [
+      "A",
+      "A-7",
+      "특수 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_a_8_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "빠른 패시지의 성패는 손가락의 '준비 높이'에 있다 — 모든 손가락이 최소 높이로 준비된 상태에서 움직임 거리를 줄이는 것이 핵심이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryA.js#A-8-1",
+    "topic": "빠른 패시지 (Fast Passages)",
+    "techniqueTags": [
+      "A",
+      "A-8",
+      "손가락 민첩성"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_1_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활 그립은 '잡는 것'이 아니라 '걸쳐 있는 것'이며, 엄지 끝과 손가락들이 활 스틱에 가볍게 접촉하여 힘이 자연스럽게 전달되어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-1-1",
+    "topic": "활 그립 (Bow Hold)",
+    "techniqueTags": [
+      "B",
+      "B-1",
+      "활 그립 & 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_1_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활털은 현과 완전히 평면으로 접촉(flat hair)할 때 최대 마찰력을 얻으며, 활이 기울어지면 실제 접촉 털의 양이 줄어들어 소리가 얇아진다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-1-2",
+    "topic": "플랫 헤어 & 활 각도",
+    "techniqueTags": [
+      "B",
+      "B-1",
+      "활 그립 & 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_1_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활은 항상 駒(브릿지)와 수직으로 움직여야 하며, 이를 위해 팔꿈치의 회전 동작이 활의 직선 궤도를 만들어준다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-1-3",
+    "topic": "활 방향 (Straight Bow)",
+    "techniqueTags": [
+      "B",
+      "B-1",
+      "활 그립 & 셋업"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_2_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "바이올린의 모든 소리는 활의 접촉점(SP: Sounding Point), 활 속도(Bow Speed), 활 압력(Bow Weight)의 세 변수 조합으로 결정되며, 이 세 변수는 항상 균형을 이루어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-2-1",
+    "topic": "접촉점·속도·압력 3변수",
+    "techniqueTags": [
+      "B",
+      "B-2",
+      "톤 프로덕션"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_2_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "개방현에서 최대한 풍부한 '코어(core)'가 있는 소리를 만드는 것이 모든 톤 프로덕션의 기초이며, 팔의 무게를 완전히 현에 전달하는 '이완 상태'에서 가능하다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-2-2",
+    "topic": "개방현 톤 릴리즈",
+    "techniqueTags": [
+      "B",
+      "B-2",
+      "톤 프로덕션"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_2_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활의 접촉점(Sounding Point)은 브릿지와 지판 사이의 어느 위치이며, 음량과 음색을 결정하는 핵심 변수로 의도적으로 선택되어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-2-3",
+    "topic": "사운딩 포인트 탐구",
+    "techniqueTags": [
+      "B",
+      "B-2",
+      "톤 프로덕션"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_2_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "전체 활의 길이를 음악적 프레이즈의 형태에 맞게 계획적으로 배분해야 하며, 예상치 못한 활 소진이 없어야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-2-4",
+    "topic": "활 배분 & 경제성",
+    "techniqueTags": [
+      "B",
+      "B-2",
+      "톤 프로덕션"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_3_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활 방향 전환은 손가락의 '선행 유연성'으로 흡수되어야 하며, 팔 전체가 방향을 바꾸기 전 손가락이 먼저 방향 전환을 준비함으로써 전환 지점을 매끄럽게 만든다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-3-1",
+    "topic": "활 바꾸기 (Bow Change)",
+    "techniqueTags": [
+      "B",
+      "B-3",
+      "활 방향 전환 & 레가토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_3_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "레가토는 단순히 '끊지 않는 것'이 아니라, 프레이즈 전체에 걸쳐 방향감 있는 에너지 흐름을 유지하는 것이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-3-2",
+    "topic": "레가토 에너지 유지",
+    "techniqueTags": [
+      "B",
+      "B-3",
+      "활 방향 전환 & 레가토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_3_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "현 교차는 팔꿈치의 높낮이 변화로 이루어지며, 손목이나 손가락이 주도할 경우 동작이 불안정해진다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-3-3",
+    "topic": "현 바꾸기 (String Crossing)",
+    "techniqueTags": [
+      "B",
+      "B-3",
+      "활 방향 전환 & 레가토"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_4_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "콜레는 활이 현에 정착한 상태에서 손가락으로 '집어당기는' 동작으로 소리를 내며, 스피카토와 스타카토의 기초 동작이 된다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-4-1",
+    "topic": "콜레 (Collé)",
+    "techniqueTags": [
+      "B",
+      "B-4",
+      "Off-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_4_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활의 탄성과 중력의 균형점(Balance Point)을 활용하여 활이 현에서 자연스럽게 튀어 오르게 하는 기법 — '활이 스스로 뛰게 하라'.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-4-2",
+    "topic": "스피카토 (Spiccato)",
+    "techniqueTags": [
+      "B",
+      "B-4",
+      "Off-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_4_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "소티에는 스피카토보다 빠른 속도에서 활의 자연 진동(활 스틱 탄성)을 이용하며, 연주자가 튀기는 것이 아니라 활이 스스로 진동하도록 '허용'하는 것이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-4-3",
+    "topic": "소티에 (Sautillé)",
+    "techniqueTags": [
+      "B",
+      "B-4",
+      "Off-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_4_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활을 현에 던져 여러 번 튕기게 하는 기법으로, 관성과 중력을 이용해 연속적인 소리를 만들며 팔의 완전한 이완이 전제조건이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-4-4",
+    "topic": "리코셰 (Ricochet)",
+    "techniqueTags": [
+      "B",
+      "B-4",
+      "Off-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활을 현에 고정한 상태에서 강한 압력과 함께 빠르게 출발하여 날카로운 어택을 만드는 기법 — '멈춤·폭발' 두 단계의 명확한 분리가 핵심이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-1",
+    "topic": "마르텔레 (Martelé)",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활털의 무게를 현에 자연스럽게 싣고, 팔의 무게를 이용해 현에서 활이 방향 전환하는 순간 소리를 분리하는 가장 기본적인 활 기법이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-2",
+    "topic": "데타셰 (Détaché)",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "악센트는 순간적인 압력 증가와 활 속도 증가의 조합으로 만들어지며, 악센트 후 즉시 정상 수준으로 복귀해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-3",
+    "topic": "악센트 (Accent)",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "하나의 활 방향 안에서 여러 음을 스타카토로 분리하는 기법으로, 손가락의 '집었다 놓기' 동작으로 각 음 사이를 끊는다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-4",
+    "topic": "슬러 스타카토",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_5",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "포르타토는 슬러 안에서 각 음을 약간 강조하여 연결되면서도 구분되는 소리를 만드는 기법으로, 활 압력의 경미한 펄스(pulse)로 구현한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-5",
+    "topic": "포르타토 (Portato)",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_6",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "오른손 검지로 현을 튕기는 기법으로, 튕기는 방향과 현의 진동 방향이 수직이 되도록 하면 가장 풍부한 소리가 난다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-6",
+    "topic": "피치카토 — 오른손",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_7",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "술 폰티첼로(sul ponticello)는 브릿지 가까이에서 연주하여 배음이 풍부한 날카로운 소리를, 술 따스토(sul tasto)는 지판 위에서 연주하여 부드럽고 둥근 소리를 만든다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-7",
+    "topic": "술 폰티첼로 & 술 따스토",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_b_5_8",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활 스틱의 나무 부분으로 현을 쳐서 타악기적인 딸깍 소리를 만드는 특수 기법으로, 현대 음악에서 주로 사용된다.",
+    "pageOrLocation": "src/data/taxonomy/categoryB.js#B-5-8",
+    "topic": "콜 레뇨 (Col Legno)",
+    "techniqueTags": [
+      "B",
+      "B-5",
+      "On-String 기법"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_1_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "모든 음악 프레이즈는 고점(클라이막스)을 향해 나아가고 그 너머로 사그라지는 호흡 구조를 가지며, 연주자는 그 정점을 미리 계획하고 에너지를 그 방향으로 운용해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-1-1",
+    "topic": "클라이막스 계획",
+    "techniqueTags": [
+      "C",
+      "C-1",
+      "프레이징"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_1_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "다이내믹은 단순한 음량 차이가 아니라 음악적 의미의 변화이며, pp와 ff 사이의 충분한 대비 폭이 음악적 표현의 범위를 결정한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-1-2",
+    "topic": "다이내믹 구현",
+    "techniqueTags": [
+      "C",
+      "C-1",
+      "프레이징"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_1_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "보잉(다운/업 활 방향)의 선택은 음악적 강세와 프레이즈 형태에 맞게 이루어져야 하며, 관습적인 보잉이 표현에 맞지 않을 때는 비관습적 보잉을 의도적으로 선택해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-1-3",
+    "topic": "보잉 선택 (예술적 표현 / 기술적 실행)",
+    "techniqueTags": [
+      "C",
+      "C-1",
+      "프레이징"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_1_4",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "더블스톱이나 화음에서 어느 성부(위/아래)를 강조할 것인가를 결정하고 그것을 활의 기울기와 압력 배분으로 실현하는 것이 보이싱이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-1-4",
+    "topic": "성부 표현 (Voicing)",
+    "techniqueTags": [
+      "C",
+      "C-1",
+      "프레이징"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_2_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "안정적인 리듬은 외부 메트로놈이 아닌 내면에서 울리는 '펄스(pulse)'에 의해 생성되며, 연주자는 그 펄스를 신체로 느끼며 연주해야 한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-2-1",
+    "topic": "박자 세분화 & 내면 펄스",
+    "techniqueTags": [
+      "C",
+      "C-2",
+      "리듬 & 박자"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_2_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "루바토는 '박자를 흔드는 것'이 아니라 '빌린 시간을 돌려주는 것'으로, 어딘가에서 늘인 시간은 반드시 다른 곳에서 만회되어 전체 박자감이 유지된다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-2-2",
+    "topic": "리듬 표현 & 루바토",
+    "techniqueTags": [
+      "C",
+      "C-2",
+      "리듬 & 박자"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_2_3",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "아고긱은 음표의 시간적 길이(지속 시간)를 강세로 사용하는 기법으로, 음량이 아닌 '길게 유지함'으로써 강조를 만든다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-2-3",
+    "topic": "아고긱 (Agogic)",
+    "techniqueTags": [
+      "C",
+      "C-2",
+      "리듬 & 박자"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_3_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "모든 음악 프레이즈는 호흡으로 시작되며, 악기를 준비하는 것이 아니라 몸이 먼저 소리를 '부르는' 것이 연주의 출발점이다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-3-1",
+    "topic": "프레이즈 시작 전 호흡",
+    "techniqueTags": [
+      "C",
+      "C-3",
+      "호흡 & 전신 연결"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_c_3_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "연주 중 '잘하려는' 집중이 아닌 '음악을 전달하려는' 집중이 이루어질 때 가장 자연스럽고 표현력 있는 연주가 가능하다.",
+    "pageOrLocation": "src/data/taxonomy/categoryC.js#C-3-2",
+    "topic": "연주 마인드셋",
+    "techniqueTags": [
+      "C",
+      "C-3",
+      "호흡 & 전신 연결"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_d_1_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "턱받침과 어깨받침은 악기를 '잡는' 것이 아니라 '지지'하도록 맞춤 설정되어야 하며, 두 보조 장비의 높이 조합이 왼손 자유도에 직접적인 영향을 미친다.",
+    "pageOrLocation": "src/data/taxonomy/categoryD.js#D-1-1",
+    "topic": "턱받침 & 어깨받침 선택",
+    "techniqueTags": [
+      "D",
+      "D-1",
+      "악기 세팅"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_d_1_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "바이올린의 수평 방향(좌우 각도)과 수직 각도(넥 높낮이)는 활이 각 현에 접근하는 팔꿈치 높이와 직접 연관되며, 잘못된 각도는 일부 현에서의 보잉을 구조적으로 어렵게 만든다.",
+    "pageOrLocation": "src/data/taxonomy/categoryD.js#D-1-2",
+    "topic": "악기 방향 & 각도",
+    "techniqueTags": [
+      "D",
+      "D-1",
+      "악기 세팅"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_d_2_1",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "활 장력(나사 조임)은 스틱의 탄성과 직접 연관되며, 너무 느슨하면 탄성이 없어 소리가 죽고, 너무 강하면 스틱이 굳어 미묘한 터치가 불가능해진다.",
+    "pageOrLocation": "src/data/taxonomy/categoryD.js#D-2-1",
+    "topic": "활 장력 조절",
+    "techniqueTags": [
+      "D",
+      "D-2",
+      "활 & 현 설정"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  },
+  {
+    "id": "claim_opus_baseline_d_2_2",
+    "sourceId": "src_opus_baseline_taxonomy",
+    "quoteOrSummary": "현의 수명과 악기의 물리적 상태(브릿지, 너트, 사운드포스트)는 소리 품질에 직접적인 영향을 미치며, 정기적인 점검이 연습 효율을 보호한다.",
+    "pageOrLocation": "src/data/taxonomy/categoryD.js#D-2-2",
+    "topic": "현 & 악기 상태 점검",
+    "techniqueTags": [
+      "D",
+      "D-2",
+      "활 & 현 설정"
+    ],
+    "claimType": "principle",
+    "confidence": 1,
+    "extractionNote": "Imported from the current Opus taxonomy as a reviewed baseline claim."
+  }
+]
